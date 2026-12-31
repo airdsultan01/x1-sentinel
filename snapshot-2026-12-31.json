@@ -1,0 +1,26 @@
+{
+  "network": "X1 EcoChain Maculatus testnet",
+  "chain_id": 10778,
+  "explorer": "https://maculatus-scan.x1eco.com",
+  "checked_at_utc": "2026-12-31T06:56:11.792838+00:00",
+  "latest_height": 13778293,
+  "latest_block_time_utc": "2026-12-31T06:55:49.000000Z",
+  "latest_block_age_s": 22.8,
+  "total_blocks": "13776160",
+  "total_transactions": "241151615",
+  "transactions_today": "48394",
+  "network_utilization_pct": 1.1334079,
+  "sampled_blocks": 500,
+  "sample_range": [
+    13777794,
+    13778293
+  ],
+  "avg_block_time_s_sampled": 3.0,
+  "avg_tx_per_block_sampled": 3.53,
+  "distinct_proposers_sampled": 1,
+  "top_proposer": "0x49ec31C8C27861DF9Aa7a24C1362b6f2799CB8a0",
+  "top_proposer_share": 1.0,
+  "alerts": [
+    "SINGLE PROPOSER: all sampled blocks share one miner/proposer address (0x49ec31C8C27861DF9Aa7a24C1362b6f2799CB8a0). Either block production is centralized right now, or the explorer's miner field is a relayer/sequencer address \u2014 either way, per-validator uptime cannot be verified from this field alone."
+  ]
+}

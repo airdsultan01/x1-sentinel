@@ -1,0 +1,9 @@
+X1 Sentinel demo — Maculatus testnet (chain 10778)
+  latest height      : 13,778,285
+  latest block       : 2026-12-31T06:55:25.000000Z (22s ago)
+  total transactions : 241,151,615
+  tx today           : 48,394
+  sampled            : 500 blocks (13,777,786–13,778,285)
+  avg block time     : 3.00s   avg tx/block: 3.53
+  distinct proposers : 1 (top share 100%)
+  ALERT: SINGLE PROPOSER: all sampled blocks share one miner/proposer address (0x49ec31C8C27861DF9Aa7a24C1362b6f2799CB8a0). Either block production is centralized right now, or the explorer's miner field is a relayer/sequencer address — either way, per-validator uptime cannot be verified from this field alone.
